@@ -1,4 +1,4 @@
-module github.com/VictoriaMetrics-Community/mcp-victoriametrics
+module github.com/iflow-mcp/mcp-victoriametrics
 
 go 1.25.4
 

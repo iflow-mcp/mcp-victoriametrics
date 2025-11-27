@@ -17,11 +17,11 @@ import (
 
 	"github.com/VictoriaMetrics/metrics"
 
-	"github.com/VictoriaMetrics-Community/mcp-victoriametrics/cmd/mcp-victoriametrics/config"
-	"github.com/VictoriaMetrics-Community/mcp-victoriametrics/cmd/mcp-victoriametrics/hooks"
-	"github.com/VictoriaMetrics-Community/mcp-victoriametrics/cmd/mcp-victoriametrics/prompts"
-	"github.com/VictoriaMetrics-Community/mcp-victoriametrics/cmd/mcp-victoriametrics/resources"
-	"github.com/VictoriaMetrics-Community/mcp-victoriametrics/cmd/mcp-victoriametrics/tools"
+	"github.com/iflow-mcp/mcp-victoriametrics/cmd/mcp-victoriametrics/config"
+	"github.com/iflow-mcp/mcp-victoriametrics/cmd/mcp-victoriametrics/hooks"
+	"github.com/iflow-mcp/mcp-victoriametrics/cmd/mcp-victoriametrics/prompts"
+	"github.com/iflow-mcp/mcp-victoriametrics/cmd/mcp-victoriametrics/resources"
+	"github.com/iflow-mcp/mcp-victoriametrics/cmd/mcp-victoriametrics/tools"
 )
 
 var (

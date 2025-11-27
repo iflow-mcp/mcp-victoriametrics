@@ -7,8 +7,8 @@ import (
 	"github.com/mark3labs/mcp-go/mcp"
 	"github.com/mark3labs/mcp-go/server"
 
-	"github.com/VictoriaMetrics-Community/mcp-victoriametrics/cmd/mcp-victoriametrics/config"
-	"github.com/VictoriaMetrics-Community/mcp-victoriametrics/cmd/mcp-victoriametrics/resources"
+	"github.com/iflow-mcp/mcp-victoriametrics/cmd/mcp-victoriametrics/config"
+	"github.com/iflow-mcp/mcp-victoriametrics/cmd/mcp-victoriametrics/resources"
 )
 
 const toolNameDocumentation = "documentation"

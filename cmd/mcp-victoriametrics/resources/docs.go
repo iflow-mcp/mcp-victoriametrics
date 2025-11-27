@@ -13,8 +13,8 @@ import (
 	"github.com/mark3labs/mcp-go/mcp"
 	"github.com/mark3labs/mcp-go/server"
 
-	"github.com/VictoriaMetrics-Community/mcp-victoriametrics/cmd/mcp-victoriametrics/config"
-	"github.com/VictoriaMetrics-Community/mcp-victoriametrics/cmd/mcp-victoriametrics/utils"
+	"github.com/iflow-mcp/mcp-victoriametrics/cmd/mcp-victoriametrics/config"
+	"github.com/iflow-mcp/mcp-victoriametrics/cmd/mcp-victoriametrics/utils"
 )
 
 //go:embed vm/content vmsite/content/blog
